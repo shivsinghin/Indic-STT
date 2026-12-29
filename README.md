@@ -25,7 +25,7 @@ The server is optimized for GPU inference:
 |----------|------|----------|------|----------|------|
 | Assamese | as | Hindi | hi | Nepali | ne |
 | Bengali | bn | Kannada | kn | Odia | or |
-| Bodo | br | Kashmiri | ks | Punjabi | pa |
+| Bodo | brx | Kashmiri | ks | Punjabi | pa |
 | Dogri | doi | Konkani | kok | Sanskrit | sa |
 | Gujarati | gu | Maithili | mai | Santali | sat |
 | Malayalam | ml | Manipuri | mni | Sindhi | sd |

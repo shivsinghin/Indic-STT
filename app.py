@@ -33,7 +33,7 @@ if torch.cuda.is_available():
     torch.cuda.empty_cache()
 
 LANGUAGE_NAME_TO_CODE = {
-    "Assamese": "as", "Bengali": "bn", "Bodo": "br", "Dogri": "doi",
+    "Assamese": "as", "Bengali": "bn", "Bodo": "brx", "Dogri": "doi",
     "Gujarati": "gu", "Hindi": "hi", "Kannada": "kn", "Kashmiri": "ks",
     "Konkani": "kok", "Maithili": "mai", "Malayalam": "ml", "Manipuri": "mni",
     "Marathi": "mr", "Nepali": "ne", "Odia": "or", "Punjabi": "pa",
@@ -81,8 +81,7 @@ def transcribe_audio(audio_path: str, language_name: str) -> str:
 
 @app.get("/", response_class=HTMLResponse)
 async def index(request: Request):
-    return templates.TemplateResponse("index.html", {
-        "request": request,
+    return templates.TemplateResponse(request, "index.html", {
         "languages": list(LANGUAGE_NAME_TO_CODE.keys()),
         "default_language": "Hindi"
     })
